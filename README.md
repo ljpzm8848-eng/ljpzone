@@ -1,0 +1,2 @@
+# ljpzone
+ai note
